@@ -71,6 +71,11 @@ just before a last small change to the demo's start-up switch; the library is th
   publishing. No naming or logo rules for third-party tools were found. The name "GMNewgrounds" says what it works with;
   this project is not made, approved or supported by Newgrounds.
 
+## Support
+
+GMNewgrounds is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva Games
+on Ko-fi: https://ko-fi.com/kaguva. Tips pay for new extensions and test devices. They are never required.
+
 ## Licence
 
 Free to use, also in games you sell: put "Uses GMNewgrounds by Kaguva Games" in the credits. See [LICENSE](LICENSE) and
