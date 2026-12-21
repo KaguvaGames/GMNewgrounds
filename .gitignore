@@ -1,0 +1,10 @@
+# what builds and tests leave behind
+output/
+**/out/
+__pycache__/
+*.pyc
+*.user
+.vs/
+.DS_Store
+# scripts and results for one developer's own machines
+_work/

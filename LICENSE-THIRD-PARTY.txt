@@ -1,0 +1,12 @@
+GMNewgrounds contains this work of others:
+
+- The demo's font picture (source/GMNewgrounds_gml/fonts/fnt_ui) is made from Noto Sans,
+  Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic),
+  under the SIL Open Font License 1.1 (text: https://openfontlicense.org). The extension itself doesn't need it.
+
+Written for GMNewgrounds, not copied: the AES-128 and RC4 code (from FIPS-197 and the published RC4 algorithm), and the
+pretend gateway in tools/mock (from Newgrounds' public documentation at https://www.newgrounds.io/help/).
+Not included: Newgrounds' own libraries. The tests use published test vectors (FIPS-197, NIST SP 800-38A, RC4).
+
+Newgrounds and Newgrounds.io are trademarks of Newgrounds.com, Inc. This project is not made, approved or supported by
+Newgrounds.

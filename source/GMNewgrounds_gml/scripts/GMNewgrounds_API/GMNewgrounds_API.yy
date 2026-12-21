@@ -1,0 +1,10 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GMNewgrounds_API",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GMNewgrounds_API",
+  "parent":{"name":"GMNewgrounds","path":"folders/GMNewgrounds.yy",},
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,10 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GMNewgrounds_Crypto",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GMNewgrounds_Crypto",
+  "parent":{"name":"GMNewgrounds","path":"folders/GMNewgrounds.yy",},
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
