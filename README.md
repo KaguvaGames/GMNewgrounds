@@ -19,6 +19,19 @@ The Newgrounds.io API for GameMaker: functions that start with `newgrounds_`.
 
 <img src="docs/pictures/phone.png" width="260" alt="The same demo at phone size">
 
+## When to use it
+
+**A good choice for:**
+
+- Games published on Newgrounds that want medals, scoreboards and cloud saves there, also in the computer version.
+- Writing the code before you have an account: a pretend Newgrounds server for tests comes with it.
+
+**Better with something else:**
+
+- A Newgrounds game without medals, scores or cloud saves: upload the normal web export and add nothing.
+- Games on other sites or stores: use that store's own medals and scores, or GMSupabase for a leaderboard of your own.
+- Scores with a prize: Newgrounds itself says not to trust its encryption for security, because players can cheat it.
+
 ## Tests
 
 All tests run against the pretend gateway in `tools/mock`, built from Newgrounds' public documentation. It opens secure
