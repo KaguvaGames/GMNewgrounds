@@ -86,11 +86,11 @@ just before a last small change to the demo's start-up switch; the library is th
 
 ## Support
 
-GMNewgrounds is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva Games
+GMNewgrounds is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva
 on Ko-fi: https://ko-fi.com/kaguva. Tips pay for new extensions and test devices. They are never required.
 
 ## Licence
 
-Free to use, also in games you sell: put "Uses GMNewgrounds by Kaguva Games" in the credits. See [LICENSE](LICENSE) and
+Free to use, also in games you sell: put "Uses GMNewgrounds by Kaguva" in the credits. See [LICENSE](LICENSE) and
 [LICENSE-THIRD-PARTY.txt](LICENSE-THIRD-PARTY.txt). No Newgrounds code is included. Newgrounds is a trademark of
 Newgrounds.com, Inc.
